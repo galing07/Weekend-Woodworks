@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://diy-wood-projects.vercel.app/sitemap.xml
+Sitemap: https://weekend-woodworks.vercel.app/sitemap.xml
 
 # Keep crawl focused on content pages
 Disallow: /google3658c6956894228d.html
